@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASM Entrümpelung | Zuverlässig, Schnell & Günstig</title>
+    <meta name="description"
+        content="Kostenlose Besichtigung. Festpreis-Garantie. Wir räumen Wohnungen, Häuser, Firmen und bieten Auto-Transporte an.">
+
+    <!-- Google Fonts: Montserrat for Headings (Industrial/Bold) and Inter for Body (Readable/Clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome Vector Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-900 text-gray-100 font-sans">
+
+    <!-- Header & Navigation -->
+    <header class="header sticky">
+        <div class="container header-inner">
+            <a href="#" class="brand">
+                <span class="brand-asm">ASM</span>
+                <span class="brand-sub">ENTRÜMPELUNG</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav id="main-nav" class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#leistungen" class="nav-item">Leistungen</a></li>
+                    <li><a href="#vorteile" class="nav-item">Ihre Vorteile</a></li>
+                    <li><a href="#kontakt" class="nav-item">Kontakt</a></li>
+                </ul>
+                <div class="header-cta">
+                    <a href="#kontakt" class="btn btn-primary"><i class="fas fa-phone-alt btn-icon"></i> 01520
+                        4122444</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero hero-pattern">
+        <div class="container hero-layout">
+            <div class="hero-content">
+                <div class="hero-badge">Professionell & Diskret</div>
+                <h1 class="hero-title">
+                    SIE BRAUCHEN PLATZ?<br>
+                    <span class="text-orange">WIR MACHEN'S SAUBER!</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Die vertrauensvolle Lösung für Ihre Räumung. Ob Wohnung, Haus, Keller oder gewerbliche Objekte – wir
+                    arbeiten schnell, sauber und diskret.
+                </p>
+                <div class="hero-actions">
+                    <a href="#cta-form" class="btn btn-orange btn-lg">Kostenloses Angebot anfordern</a>
+                    <div class="hero-guarantee">
+                        <i class="fas fa-check-circle text-orange"></i> Festpreis-Garantie
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="leistungen" class="section bg-gray-950">
+        <div class="container">
+            <header class="section-header">
+                <h2>Was wir <span class="text-orange">anbieten</span></h2>
+                <p>Umfassende Lösungen für jede Entrümpelungs-Herausforderung.</p>
+            </header>
+
+            <div class="grid services-grid">
+                <!-- Service Card 1 -->
+                <article class="card service-card line-hover">
+                    <div class="card-icon"><i class="fas fa-home"></i></div>
+                    <h3 class="card-title">Wohnungen & Häuser</h3>
+                    <p class="card-desc">Komplette besenreine Räumung von privaten Haushalten, Dachböden bis Kellern.
+                        Stressfrei für Sie.</p>
+                </article>
+
+                <!-- Service Card 2 -->
+                <article class="card service-card line-hover">
+                    <div class="card-icon"><i class="fas fa-building"></i></div>
+                    <h3 class="card-title">Firmen & Nachlässe</h3>
+                    <p class="card-desc">Pünktliche Auflösung von Büros und Gewerberäumen. Respektvolle und diskrete
+                        Abwicklung von Nachlässen.</p>
+                </article>
+
+                <!-- Service Card 3 -->
+                <article class="card service-card line-hover">
+                    <div class="card-icon"><i class="fas fa-truck-loading"></i></div>
+                    <h3 class="card-title">Sperrmüll & Entsorgung</h3>
+                    <p class="card-desc">Wir entsorgen sortenrein nach gesetzlichen Bestimmungen. Nachhaltig und
+                        umweltgerecht.</p>
+                </article>
+
+                <!-- Service Card 4 -->
+                <article class="card service-card line-hover border-orange">
+                    <div class="card-badge bg-orange text-white">Spezialdienst</div>
+                    <div class="card-icon text-orange"><i class="fas fa-truck-pickup"></i></div>
+                    <h3 class="card-title">Auto-Transporte</h3>
+                    <p class="card-desc">Fahrzeugtransporte bis 3,5 Tonnen. Wir schleppen Ihr abgemeldetes oder defektes
+                        Auto sicher ab!</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Slider Section -->
+    <section id="vorher-nachher" class="section bg-gray-950 border-t border-gray-800">
+        <div class="container">
+            <header class="section-header text-center">
+                <h2>QUALITÄT DIE MAN <span class="text-orange">SIEHT</span></h2>
+                <p>Überzeugen Sie sich selbst von unseren Ergebnissen.</p>
+            </header>
+
+            <div class="slider-wrapper">
+                <div class="comparison-slider">
+                    <!-- Base Image (Nachher / Right side) -->
+                    <div class="image-container after-image-base">
+                        <img src="after.png" alt="Nachher">
+                        <span class="slider-label label-after">NACHHER</span>
+                    </div>
+                    <!-- Clipped Overlay (Vorher / Left side) -->
+                    <div class="image-container before-image-overlay">
+                        <img src="before.jpeg" alt="Vorher">
+                        <span class="slider-label label-before">VORHER</span>
+                    </div>
+                    <!-- Draggable Handle -->
+                    <div class="slider-handle">
+                        <div class="slider-line"></div>
+                        <div class="slider-button">
+                            <i class="fas fa-arrows-alt-h text-gray-900"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages / Features -->
+    <section id="vorteile" class="section bg-gray-900 border-t border-gray-800">
+        <div class="container">
+            <header class="section-header text-center">
+                <h2>ZUVERLÄSSIG, <span class="text-orange">SCHNELL</span> & GÜNSTIG!</h2>
+            </header>
+
+            <div class="grid advantages-grid">
+                <div class="advantage-item">
+                    <div class="adv-icon"><i class="fas fa-search-location"></i></div>
+                    <h4>Kostenlose <br>Besichtigung</h4>
+                </div>
+                <div class="advantage-item highlight">
+                    <div class="adv-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h4>Festpreis- <br>Garantie</h4>
+                </div>
+                <div class="advantage-item">
+                    <div class="adv-icon"><i class="fas fa-stopwatch"></i></div>
+                    <h4>Schnelle <br>Termine</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Lead Gen -->
+    <section id="cta-form" class="section bg-gray-950">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2>Bereit für ein bisschen <span class="text-orange">Platz?</span></h2>
+                <p>Lassen Sie uns die schwere Arbeit machen. Kontaktieren Sie uns für eine kostenlose Beratung vor Ort.
+                </p>
+
+                <div class="contact-info-list">
+                    <div class="info-row">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <strong>Rufen Sie uns an</strong>
+                            <a href="tel:015204122444">01520 4122444</a>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Schreiben Sie uns</strong>
+                            <a href="mailto:Vs@Asm-entruempelung.de">Vs@Asm-entruempelung.de</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-form-wrapper">
+                <form id="contactForm" class="contact-form" novalidate>
+                    <h3>Rückruf anfordern</h3>
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Ihr vollständiger Name">
+                        <span class="error-msg" id="name-error">Bitte geben Sie Ihren Namen ein.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefonnummer *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Ihre Telefonnummer">
+                        <span class="error-msg" id="phone-error">Bitte geben Sie eine gültige Telefonnummer ein.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Gewünschte Leistung</label>
+                        <select id="service" name="service">
+                            <option value="wohnung">Wohnungs- / Hausräumung</option>
+                            <option value="keller">Keller- / Dachbodenräumung</option>
+                            <option value="firma">Firmenauflösung</option>
+                            <option value="auto">Auto-Transport (bis 3,5t)</option>
+                            <option value="sonstiges">Sonstiges</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-orange w-full">Unverbindlich anfragen</button>
+                    <p class="form-success hidden" id="form-success-msg">Vielen Dank! Wir rufen Sie in Kürze zurück.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Impressum -->
+    <footer id="kontakt" class="footer border-t border-gray-800">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="brand-asm text-2xl">ASM</span> <span class="brand-sub">ENTRÜMPELUNG</span>
+                <p class="footer-slogan mt-4 text-gray-400">Wir machen's sauber! Ihre Experten für Räumungen in der
+                    Region.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Rechtliches</h4>
+                <ul>
+                    <li><a href="#impressumModal" class="modal-trigger">Impressum</a></li>
+                    <li><a href="#datenschutzModal" class="modal-trigger">Datenschutz</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 ASM Entrümpelung. Alle Rechte vorbehalten.</p>
+                <p>Inhaber: Vehbija Shabani</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals for Legal Text -->
+    <div id="impressumModal" class="modal hidden" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Impressum</h2>
+                <button class="modal-close" aria-label="Schließen"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <h3>Angaben gemäß § 5 TMG</h3>
+                <p><strong>ASM Entrümpelung</strong></p>
+                <p>Inhaber: Vehbija Shabani</p>
+                <p>[Musterstraße 123]<br>[12345 Musterstadt]</p>
+
+                <h3>Kontakt</h3>
+                <p>Telefon: 01520 4122444<br>E-Mail: Vs@Asm-entruempelung.de</p>
+
+                <p><strong>Hinweis:</strong> Dieses Impressum ist ein Platzhalter und muss durch die vollständige
+                    Adresse und ggf. Umsatzsteuer-ID ergänzt werden.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="datenschutzModal" class="modal hidden" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Datenschutzerklärung</h2>
+                <button class="modal-close" aria-label="Schließen"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <p>Wir nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten
+                    vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften.</p>
+                <p><strong>Hinweis:</strong> Platzhalter für rechtssichere Datenschutzerklärung (DSGVO).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
